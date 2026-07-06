@@ -1,6 +1,7 @@
 import BlogCat from "@/components/blog/BlogCat";
 import BlogHero from "@/components/blog/BlogHero";
 import Blogletter from "@/components/blog/Blogletter";
+import {blogData} from "@/data/blogData";
 
 
 async function fetchBlogs() {
@@ -19,6 +20,7 @@ async function Blog() {
             <BlogHero />
             <BlogCat data={data} />
             <Blogletter />
+            <blogData />
         </div>
     )
 }
